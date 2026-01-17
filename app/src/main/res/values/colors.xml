@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors - Calming Blue Gradient -->
+    <color name="wm_primary_blue">#4A90E2</color>
+    <color name="wm_primary_blue_dark">#2E5C8A</color>
+    <color name="wm_primary_blue_light">#6BA5E7</color>
+
+    <!-- Secondary Colors - Fresh Green -->
+    <color name="wm_secondary_green">#4CAF50</color>
+    <color name="wm_secondary_green_dark">#388E3C</color>
+    <color name="wm_secondary_green_light">#81C784</color>
+
+    <!-- Accent Colors - Vibrant & Energetic -->
+    <color name="wm_accent_blue">#2196F3</color>
+    <color name="wm_accent_purple">#9C27B0</color>
+    <color name="wm_accent_orange">#FF9800</color>
+    <color name="wm_accent_pink">#E91E63</color>
+    <color name="wm_accent_teal">#00BCD4</color>
+
+    <!-- Background Colors -->
+    <color name="wm_background">#F5F7FA</color>
+    <color name="wm_background_card">#FFFFFF</color>
+    <color name="wm_background_gradient_start">#E3F2FD</color>
+    <color name="wm_background_gradient_end">#F3E5F5</color>
+
+    <!-- Text Colors -->
+    <color name="wm_text_primary">#1A1A1A</color>
+    <color name="wm_text_secondary">#757575</color>
+    <color name="wm_text_tertiary">#BDBDBD</color>
+    <color name="wm_text_white">#FFFFFF</color>
+
+    <!-- Progress & Status Colors -->
+    <color name="wm_progress_track">#E8F5E9</color>
+    <color name="wm_success">#4CAF50</color>
+    <color name="wm_warning">#FFC107</color>
+    <color name="wm_error">#F44336</color>
+
+    <!-- Mood Colors (for emoji backgrounds) -->
+    <color name="wm_mood_happy">#FFF9C4</color>
+    <color name="wm_mood_sad">#BBDEFB</color>
+    <color name="wm_mood_calm">#E1BEE7</color>
+    <color name="wm_mood_excited">#FFCCBC</color>
+    <color name="wm_mood_angry">#FFCDD2</color>
+
+    <!-- Habit Category Colors -->
+    <color name="wm_category_health">#81C784</color>
+    <color name="wm_category_fitness">#FF9800</color>
+    <color name="wm_category_mindfulness">#9C27B0</color>
+    <color name="wm_category_hydration">#00BCD4</color>
+
+    <!-- Shadow & Overlay -->
+    <color name="wm_shadow">#40000000</color>
+    <color name="wm_overlay">#80000000</color>
+    <color name="wm_ripple">#40000000</color>
+</resources>

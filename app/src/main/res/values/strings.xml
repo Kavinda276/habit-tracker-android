@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">WellnessMate</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_title_1">Track Your Habits</string>
+    <string name="onboarding_desc_1">Stay consistent with daily wellness routines like exercise, meditation, and hydration.</string>
+    <string name="onboarding_title_2">Log Your Mood</string>
+    <string name="onboarding_desc_2">Record how you feel each day with emojis and reflect on your emotional trends.</string>
+    <string name="onboarding_title_3">Hydration Reminders</string>
+    <string name="onboarding_desc_3">Get friendly reminders to drink water and boost your daily energy.</string>
+    <string name="login_title">Welcome to WellnessMate</string>
+    <string name="login_name">Name</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Password</string>
+    <string name="login_register">Register</string>
+    <string name="login_sign_in">Login</string>
+    <string name="login_switch_to_login">Already have an account? Login</string>
+    <string name="login_switch_to_register">New here? Register</string>
+    <string name="login_error_invalid">Invalid email or password</string>
+    <string name="login_error_fill_all">Please fill all fields</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_hydration_header">Hydration</string>
+    <string name="settings_hydration_enable">Enable reminders</string>
+    <string name="settings_hydration_interval">Reminder interval</string>
+    <string name="settings_share_mood">Share mood summary</string>
+    <string name="settings_reset_data">Reset all data</string>
+    <string name="settings_reset_hint">This clears habits, completions, and moods. This action cannot be undone.</string>
+    <string name="hydration_notification_text">Time to drink water and stay hydrated!</string>
+</resources>
